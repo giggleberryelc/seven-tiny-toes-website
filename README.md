@@ -15,7 +15,6 @@ A standalone, responsive static website for **Seven Tiny Toes Childcare**, Princ
 ## Step 1 — Google Sheet
 
 Open the Seven Tiny Toes spreadsheet:
-https://docs.google.com/spreadsheets/d/1o6k9ir6zmoPfnNfzqPtPdTMgPaRjDufhCjBfhVVuAhg/edit
 
 In row 1, use these **eight exact headings in this exact order**, preserving the supplied spelling of the last heading:
 
