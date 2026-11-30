@@ -1,6 +1,6 @@
 'use strict';
 // Paste the NEW Seven Tiny Toes Apps Script deployment URL here (NOT the Giggleberry URL).
-const INTEREST_ENDPOINT = '';
+const INTEREST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxPRtB-85RuwyOr61FvFxuXv0PcqeiC2Q_mhl4b9bs36471ilmBoNvlHyY0Kp7Jcp5szA/exec';
 
 const form = document.querySelector('#interest-form');
 const message = document.querySelector('#form-message');
